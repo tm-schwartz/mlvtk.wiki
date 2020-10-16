@@ -1,0 +1,1 @@
+This project has been designed to fit directly into a basic tensorflow setup. Its really easy to get started, just create a functional or sequential model and call `create_model` on it as demonstrated at bottom of README.  
