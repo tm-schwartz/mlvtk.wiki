@@ -4,7 +4,7 @@ The main goal of this project is to help people gain a mental model of what is h
 
 This technique is unique in that it allows anyone to visualize **their** model, not just a toy example or by plugging values into a loss function.
 
-This will (hopefully) be updated over time. Right now there is not much here besides a basic explanation of the project.
+This wiki (hopefully) be updated over time. Right now there is not much here besides a basic explanation of the project.
 
 
 
