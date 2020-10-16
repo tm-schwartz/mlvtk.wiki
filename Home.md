@@ -9,3 +9,8 @@ This wiki (hopefully) be updated over time. Right now there is not much here bes
 
 
 If you create an interesting visual, feel free to share it and I'll credit you if I post it!
+
+
+
+
+This project is built based off of the fantastic research and implementation found at https://github.com/tomgoldstein/loss-landscape
