@@ -22,3 +22,20 @@ self.betas = np.linspace(
             ) 
 ```
 `ext` can take a numeric value, the string `'std'` to indicate standard deviation, or an arbitrary expression
+
+- Currently, the surface plot is created based on the final location of the model ie the weight values after training is complete. If you wish to visualize the surface at any other point, here is an example. This will be made easier in the future:
+```python
+m = tf.keras.models.load_model('vwd/model_10.h5') # load checkpoint
+
+new_m = create_model(m) # create mlvtk model
+
+new_m.compile(optimizer=tf.keras.optimizers.SGD(),
+loss=tf.keras.losses.CategoricalCrossentropy(), metrics=['accuracy']) # compile mlvtk model
+
+new_m.testdat=mnist_test_data # SET TEST DATA ~~~ This is needed because we are not training this model (ie calling new_m.fit(...)
+new_m.gen_path()              # manually call gen_path to calculate xdir and ydir
+new_m.xdir=new_m.xdir[:10]    # trim xdir and ydir. This is necessary if you want to show ONLY up to the loaded epoch (in this case  # 10)
+new_m.ydir=new_m.ydir[:10]    # otherwise will plot points for ALL epochs in 'vwd/'
+new_m.surface_plot()          # call surface_plot
+
+```
