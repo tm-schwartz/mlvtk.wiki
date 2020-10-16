@@ -1,7 +1,8 @@
 # Welcome to the mlvtk wiki!
 
-The main focus of this project is to help people new to deep learning gain a mental model of what is happening during model training, and to visualize/verify how the parameter/architectural changes they make impact their dl model.
+The main goal of this project is to help people gain a mental model of what is happening during model training, and to visualize/verify how the parameter/architectural changes they make impact their dl model. 
 
+This technique is unique in that it allows anyone to visualize **their** model, not just a toy example or by plugging values into a loss function.
 
 This will (hopefully) be updated over time. Right now there is not much here besides a basic explanation of the project.
 
